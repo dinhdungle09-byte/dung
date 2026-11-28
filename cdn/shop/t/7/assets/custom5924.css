@@ -1,0 +1,19 @@
+#collection-sort-popover button {
+  color: black;
+}
+
+.Popover__Value,
+.Popover__Header,
+.Popover__Title {
+  color: #333 !important;
+}
+
+.Header__Wrapper {
+  padding: 8px 18px;
+}
+.Header {
+  box-shadow: none;
+}
+#sidebar-menu {
+  width: 100%;
+}
